@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# Keep tools out of the tree
+*.log
+AGENTS.md
+# Project notes
+docs/*.draft
+bin/.cache
